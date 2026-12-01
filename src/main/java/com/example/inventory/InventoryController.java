@@ -14,6 +14,7 @@ public class InventoryController {
                        Map.of("id", 2, "item", "Mouse", "quantity", 250),
                        Map.of("id", 3, "item", "Keyboard", "quantity", 150));
     }
+    //Added endpoint changes
     @GetMapping("/api/health")
     public Map<String, String> health() { return Map.of("status", "UP"); }
 }
