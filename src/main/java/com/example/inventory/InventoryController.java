@@ -7,6 +7,7 @@ import org.springframework.web.bind.annotation.RestController;
 
 @RestController
 public class InventoryController {
+	//Added comment
     @GetMapping("/api/inventory")
     public List<Map<String, Object>> inventory() {
         return List.of(Map.of("id", 1, "item", "Laptop", "quantity", 200),
